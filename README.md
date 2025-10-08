@@ -44,3 +44,12 @@ Repositório com os projetos desenvolvidos para a Atividade Acadêmica **Process
 ├── 📄 ...
 ...
 ```
+
+
+## Informações Técnicas
+
+- **Linguagem:** C++ (C++11 ou superior)
+- **API Gráfica:** OpenGL 3.3+ (core profile)
+- **Dependências:** GLFW, GLAD, stb_image, glm
+- **IDE/Compilador:** Visual Studio Code / MinGW / CMake (ou equivalente)
+- **Plataforma-alvo:** Windows / Linux / MacOS
